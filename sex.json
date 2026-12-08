@@ -184,55 +184,11 @@
       "filterable": 0
     },
     {
-      "key": "thzy",
-      "name": "桃花资源",
-      "type": 3,
-      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
-      "ext": "https://cdn.jsdelivr.net/gh/zyjpxys-netizen/zyjpxys@main/thzy.js",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "didi",
-      "name": "滴滴资源",
-      "type": 3,
-      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
-      "ext": "https://cdn.jsdelivr.net/gh/zyjpxys-netizen/zyjpxys@main/didi.js",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "jingpinx",
-      "name": "精品X资源",
-      "type": 3,
-      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
-      "ext": "https://cdn.jsdelivr.net/gh/zyjpxys-netizen/zyjpxys@main/jingpinx.js",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "jkun",
       "name": "JKUN资源",
       "type": 3,
       "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
       "ext": "https://cdn.jsdelivr.net/gh/zyjpxys-netizen/zyjpxys@main/jkun.js",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "xiaoji",
-      "name": "小鸡资源",
-      "type": 3,
-      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
-      "ext": "https://cdn.jsdelivr.net/gh/zyjpxys-netizen/zyjpxys@main/xiaoji.js",
       "playerType": 2,
       "searchable": 1,
       "quickSearch": 1,
